@@ -3,6 +3,30 @@
     {
       "format": "rpm",
       "architecture": "x86_64",
+      "version": "5.11.8.45417984",
+      "productVersion": "5.11.8.45417984",
+      "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-rpm/WorkBuddy-linux-x64-rpm-5.11.8.45417984-2cb2a2cb.rpm",
+      "domain": "download.codebuddy.cn",
+      "reportedSha256": "476eed93a1db87ce70096e8ae80e4c0189ebd8ab75a331cb07b3dccaf6e01b4b",
+      "upstreamTimestamp": 1796141184,
+      "firstSeen": "2026-12-03T17:54:02+00:00",
+      "source": "https://www.workbuddy.cn/v2/update?platform=workbuddy-linux-x64-rpm"
+    },
+    {
+      "format": "deb",
+      "architecture": "x86_64",
+      "version": "5.11.8.45417984",
+      "productVersion": "5.11.8.45417984",
+      "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-deb/WorkBuddy-linux-x64-deb-5.11.8.45417984-2cb2a2cb.deb",
+      "domain": "download.codebuddy.cn",
+      "reportedSha256": "916d1a8e08f33b0b6376d6fe99d30fe3e15ba680a03f7ebe50237ee8d7576a22",
+      "upstreamTimestamp": 1796141184,
+      "firstSeen": "2026-12-03T17:54:02+00:00",
+      "source": "https://www.workbuddy.cn/v2/update?platform=workbuddy-linux-x64-deb"
+    },
+    {
+      "format": "rpm",
+      "architecture": "x86_64",
       "version": "5.11.6.44396970",
       "productVersion": "5.11.6.44396970",
       "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-rpm/WorkBuddy-linux-x64-rpm-5.11.6.44396970-0f347fd9.rpm",
@@ -77,28 +101,28 @@
     "deb": {
       "format": "deb",
       "architecture": "x86_64",
-      "version": "5.11.6.44396970",
-      "productVersion": "5.11.6.44396970",
-      "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-deb/WorkBuddy-linux-x64-deb-5.11.6.44396970-0f347fd9.deb",
+      "version": "5.11.8.45417984",
+      "productVersion": "5.11.8.45417984",
+      "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-deb/WorkBuddy-linux-x64-deb-5.11.8.45417984-2cb2a2cb.deb",
       "domain": "download.codebuddy.cn",
-      "reportedSha256": "2eefe5e1e777bc8412b8bfe60b9acb4ccba20595a8a4eedaf120119e3a156de8",
-      "upstreamTimestamp": 1795120170,
-      "firstSeen": "2026-11-26T11:56:52+00:00",
+      "reportedSha256": "916d1a8e08f33b0b6376d6fe99d30fe3e15ba680a03f7ebe50237ee8d7576a22",
+      "upstreamTimestamp": 1796141184,
+      "firstSeen": "2026-12-03T17:54:02+00:00",
       "source": "https://www.workbuddy.cn/v2/update?platform=workbuddy-linux-x64-deb"
     },
     "rpm": {
       "format": "rpm",
       "architecture": "x86_64",
-      "version": "5.11.6.44396970",
-      "productVersion": "5.11.6.44396970",
-      "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-rpm/WorkBuddy-linux-x64-rpm-5.11.6.44396970-0f347fd9.rpm",
+      "version": "5.11.8.45417984",
+      "productVersion": "5.11.8.45417984",
+      "url": "https://download.codebuddy.cn/workbuddy/saas/linux-x64-rpm/WorkBuddy-linux-x64-rpm-5.11.8.45417984-2cb2a2cb.rpm",
       "domain": "download.codebuddy.cn",
-      "reportedSha256": "b5b488704b45a97142c77f8098ac6ecd345e516b8db55a7f638a80ca4f70d883",
-      "upstreamTimestamp": 1795120170,
-      "firstSeen": "2026-11-26T11:56:52+00:00",
+      "reportedSha256": "476eed93a1db87ce70096e8ae80e4c0189ebd8ab75a331cb07b3dccaf6e01b4b",
+      "upstreamTimestamp": 1796141184,
+      "firstSeen": "2026-12-03T17:54:02+00:00",
       "source": "https://www.workbuddy.cn/v2/update?platform=workbuddy-linux-x64-rpm"
     }
   },
   "schemaVersion": 2,
-  "lastChanged": "2026-11-26T11:56:52+00:00"
+  "lastChanged": "2026-12-03T17:54:02+00:00"
 }
